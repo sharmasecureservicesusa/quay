@@ -1,20 +1,7 @@
 ---
 name: Prepare Release
 
-on:
-  workflow_dispatch:
-    inputs:
-      branch:
-        description: 'the branch to prepare the release against'
-        required: true
-        default: 'master'
-      tag:
-        description: 'the tag to be released'
-        rdequired: true
-      jira:
-        description: 'PROJQUAY jira release issue'
-        required: true
-
+on: workflow_dispatch
 jobs:
   prepare:
     name: Prepare Release
